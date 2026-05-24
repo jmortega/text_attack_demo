@@ -1,0 +1,20 @@
+# ── Dependencias principales ─────────────────────────────
+textattack>=0.3.10
+transformers>=4.20.0
+torch>=1.11.0
+nltk>=3.7
+numpy>=1.21
+tqdm>=4.64
+
+# ── Requerido por TextFooler (similitud semántica con USE) ─
+# Universal Sentence Encoder se descarga automáticamente
+# desde TF Hub la primera vez que se ejecuta TextFooler.
+tensorflow>=2.10.0
+tensorflow_hub>=0.12.0
+
+# ── Recursos NLTK (descargar con setup_check.py) ─────────
+# wordnet
+# omw-1.4
+# averaged_perceptron_tagger
+# universal_tagset
+# stopwords
